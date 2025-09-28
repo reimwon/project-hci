@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-image: url(/_.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed;
+    color: #f8f8f8;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f8f8;
+}
+
+.logo img {
+    width: 7vw;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.contact-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 1vw;
+}
+
+a{
+    text-decoration: none;
+    color: #f8f8f8;
+}
+
+.hightlight{
+    width: 100%;
+    height: 70vh;
+    background-image: url(/ice.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hightlight h1{
+    font-size: 6vw;
+    width: 80vw;
+    text-align: center;
+}
+
+.mid{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.maskot{
+    display: block;
+    position: absolute;
+    left: -5vw;
+    top: 48vw;
+    width: 20vw;
+
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+   
+   
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.image-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.image-section img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+.ingredients, .directions {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.ingredients h2, .directions h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.ingredients ul, .directions ol {
+    padding-left: 20px;
+}
+
+
+.maskot2{
+    display: block;
+    position: absolute;
+    left: 30vw;
+    top: 100vw;
+    width: 40vw;
+
+}
+
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #f8f8f8;
+    align-items: center;
+    color: black;
+}
+
+.logo-footer img {
+    width: 150px;
+}
+
+.footer-links {
+    display: flex;
+}
+
+.about-us, .contact-us {
+    margin-left: 50px;
+}
+
+.about-us h3, .contact-us h3 {
+    margin-bottom: 10px;
+}
+
+.about-us a, .contact-us p {
+    display: block;
+    margin-bottom: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        flex-direction: row;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 15vw;
+    }
+
+    .nav-links a {
+        margin: 5px 0;
+        font-size: 2vw;
+    }
+
+    .contact-btn {
+        width: 20vw;
+        padding: 10px;
+        font-size: 1vw;
+    }
+
+    .hightlight {
+        height: 50vh;
+        background-size: contain;
+    }
+
+    .hightlight h1 {
+        font-size: 10vw;
+    }
+
+    .mid {
+        height: auto;
+    }
+
+    .maskot {
+        position: static;
+        width: 40vw;
+        margin: 20px 0;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .content {
+        align-items: center;
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .image-section img {
+        max-width: 100%;
+    }
+
+    .ingredients h2, .directions h2 {
+        font-size: 20px;
+    }
+
+
+    .mid{
+        width: 100%;
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+
+
+    .footer {
+        flex-direction: row;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo-footer img {
+        width: 50%;
+    }
+
+    .footer-links {
+        flex-direction: row;
+    }
+
+    .about-us,
+    .contact-us {
+        margin-left: 0;
+        font-size: 3vw;
+    }
+}
+
+
+

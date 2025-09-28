@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-image: url(/_.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed;
+    color: #f8f8f8;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f8f8;
+}
+
+.logo img {
+    width: 7vw;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.contact-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 1vw;
+}
+
+a{
+    text-decoration: none;
+    color: #f8f8f8;
+}
+
+
+
+
+
+.mid{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+     .contact-form {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 30vw;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    .contact-form h1 {
+        margin-top: 0;
+    }
+    .contact-form input, .contact-form textarea, .contact-form button {
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+    }
+    .contact-form button {
+        background-color: #5a0a8d;
+        color: white;
+        cursor: pointer;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        background-color: #f8f8f8;
+        align-items: center;
+        color: black;
+    }
+    
+    .logo-footer img {
+        width: 150px;
+    }
+    
+    .footer-links {
+        display: flex;
+    }
+    
+    .about-us, .contact-us {
+        margin-left: 50px;
+    }
+    
+    .about-us h3, .contact-us h3 {
+        margin-bottom: 10px;
+    }
+    
+    .about-us a, .contact-us p {
+        display: block;
+        margin-bottom: 5px;
+        text-decoration: none;
+        color: black;
+    }
+    @media screen and (max-width: 768px) {
+        body {
+            font-size: 14px;
+        }
+    
+        .header {
+            flex-direction: row;
+            text-align: center;
+        }
+    
+        .logo img {
+            width: 15vw;
+        }
+    
+        .nav-links a {
+            margin: 5px 0;
+            font-size: 2vw;
+        }
+    
+        .contact-btn {
+            width: 20vw;
+            padding: 10px;
+            font-size: 1vw;
+        }
+    
+    
+        .mid {
+            height: 80vh;
+        }
+    
+        .contact-form {
+            width: 90%;
+            height: auto;
+        }
+    
+        .footer {
+            flex-direction: row;
+            text-align: center;
+            padding: 10px;
+        }
+    
+        .logo-footer img {
+            width: 50%;
+        }
+    
+        .footer-links {
+            flex-direction: row;
+        }
+    
+        .about-us,
+        .contact-us {
+            margin-left: 0;
+            font-size: 3vw;
+        }
+    }
